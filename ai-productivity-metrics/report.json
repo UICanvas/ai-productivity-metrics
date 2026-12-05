@@ -1,0 +1,396 @@
+{
+  "period": {
+    "start": "2026-01-05",
+    "end": "2026-07-03"
+  },
+  "overall": {
+    "opened": 318,
+    "merged": 300,
+    "median_cycle_h": 11.950826646666666,
+    "p90_cycle_h": 31.665430169305562,
+    "median_first_review_h": 3.839391471388889,
+    "median_size": 105.5,
+    "median_review_rounds": 0.0,
+    "revert_rate": 0.03666666666666667,
+    "throughput_per_week": 11.538461538461538,
+    "ai_share": 0.41333333333333333
+  },
+  "cohorts": {
+    "ai": {
+      "opened": 130,
+      "merged": 124,
+      "median_cycle_h": 9.948496259583333,
+      "p90_cycle_h": 30.79175681244445,
+      "median_first_review_h": 3.864340961111111,
+      "median_size": 123.5,
+      "median_review_rounds": 0.0,
+      "revert_rate": 0.04032258064516129,
+      "throughput_per_week": 4.96
+    },
+    "other": {
+      "opened": 188,
+      "merged": 176,
+      "median_cycle_h": 12.890931470277778,
+      "p90_cycle_h": 31.684459484583332,
+      "median_first_review_h": 3.772631473333333,
+      "median_size": 95.5,
+      "median_review_rounds": 0.0,
+      "revert_rate": 0.03409090909090909,
+      "throughput_per_week": 6.769230769230769
+    }
+  },
+  "weekly": [
+    {
+      "week": "2026-01-05",
+      "merged": 7,
+      "merged_ai": 0,
+      "merged_other": 7,
+      "ai_share": 0.0,
+      "median_cycle_all": 12.939374378611111,
+      "median_cycle_ai": null,
+      "median_cycle_other": 12.939374378611111
+    },
+    {
+      "week": "2026-01-12",
+      "merged": 13,
+      "merged_ai": 2,
+      "merged_other": 11,
+      "ai_share": 0.15384615384615385,
+      "median_cycle_all": 12.21054917,
+      "median_cycle_ai": 14.972018216666667,
+      "median_cycle_other": 12.21054917
+    },
+    {
+      "week": "2026-01-19",
+      "merged": 14,
+      "merged_ai": 1,
+      "merged_other": 13,
+      "ai_share": 0.07142857142857142,
+      "median_cycle_all": 11.520168800416666,
+      "median_cycle_ai": 26.711474949166668,
+      "median_cycle_other": 9.802762798888889
+    },
+    {
+      "week": "2026-01-26",
+      "merged": 8,
+      "merged_ai": 1,
+      "merged_other": 7,
+      "ai_share": 0.125,
+      "median_cycle_all": 11.18475324625,
+      "median_cycle_ai": 5.082298527222222,
+      "median_cycle_other": 12.169112077777779
+    },
+    {
+      "week": "2026-02-02",
+      "merged": 15,
+      "merged_ai": 4,
+      "merged_other": 11,
+      "ai_share": 0.26666666666666666,
+      "median_cycle_all": 10.015731859166667,
+      "median_cycle_ai": 7.036213882916667,
+      "median_cycle_other": 16.679415066944443
+    },
+    {
+      "week": "2026-02-09",
+      "merged": 9,
+      "merged_ai": 1,
+      "merged_other": 8,
+      "ai_share": 0.1111111111111111,
+      "median_cycle_all": 18.93998180472222,
+      "median_cycle_ai": 28.829232343333334,
+      "median_cycle_other": 18.01133996236111
+    },
+    {
+      "week": "2026-02-16",
+      "merged": 15,
+      "merged_ai": 4,
+      "merged_other": 11,
+      "ai_share": 0.26666666666666666,
+      "median_cycle_all": 13.449926923333333,
+      "median_cycle_ai": 5.690570330694444,
+      "median_cycle_other": 17.854099363333333
+    },
+    {
+      "week": "2026-02-23",
+      "merged": 10,
+      "merged_ai": 2,
+      "merged_other": 8,
+      "ai_share": 0.2,
+      "median_cycle_all": 9.640688951944444,
+      "median_cycle_ai": 6.6223584326388885,
+      "median_cycle_other": 11.295588044999999
+    },
+    {
+      "week": "2026-03-02",
+      "merged": 12,
+      "merged_ai": 4,
+      "merged_other": 8,
+      "ai_share": 0.3333333333333333,
+      "median_cycle_all": 11.710862859583333,
+      "median_cycle_ai": 11.710862859583333,
+      "median_cycle_other": 11.979622456249999
+    },
+    {
+      "week": "2026-03-09",
+      "merged": 15,
+      "merged_ai": 5,
+      "merged_other": 10,
+      "ai_share": 0.3333333333333333,
+      "median_cycle_all": 13.38360996138889,
+      "median_cycle_ai": 11.700674331666667,
+      "median_cycle_other": 14.60185804513889
+    },
+    {
+      "week": "2026-03-16",
+      "merged": 13,
+      "merged_ai": 5,
+      "merged_other": 8,
+      "ai_share": 0.38461538461538464,
+      "median_cycle_all": 9.776278246111112,
+      "median_cycle_ai": 9.776278246111112,
+      "median_cycle_other": 9.714355534166668
+    },
+    {
+      "week": "2026-03-23",
+      "merged": 12,
+      "merged_ai": 4,
+      "merged_other": 8,
+      "ai_share": 0.3333333333333333,
+      "median_cycle_all": 12.137046923055555,
+      "median_cycle_ai": 6.792911696111112,
+      "median_cycle_other": 16.833522292916665
+    },
+    {
+      "week": "2026-03-30",
+      "merged": 11,
+      "merged_ai": 4,
+      "merged_other": 7,
+      "ai_share": 0.36363636363636365,
+      "median_cycle_all": 13.895329885555556,
+      "median_cycle_ai": 14.451925752777779,
+      "median_cycle_other": 13.895329885555556
+    },
+    {
+      "week": "2026-04-06",
+      "merged": 15,
+      "merged_ai": 6,
+      "merged_other": 9,
+      "ai_share": 0.4,
+      "median_cycle_all": 7.7213279494444444,
+      "median_cycle_ai": 6.588717108333334,
+      "median_cycle_other": 9.02282623
+    },
+    {
+      "week": "2026-04-13",
+      "merged": 12,
+      "merged_ai": 5,
+      "merged_other": 7,
+      "ai_share": 0.4166666666666667,
+      "median_cycle_all": 13.141489461805556,
+      "median_cycle_ai": 14.333453096666668,
+      "median_cycle_other": 10.621766743055556
+    },
+    {
+      "week": "2026-04-20",
+      "merged": 11,
+      "merged_ai": 7,
+      "merged_other": 4,
+      "ai_share": 0.6363636363636364,
+      "median_cycle_all": 15.20040066,
+      "median_cycle_ai": 20.231854531666666,
+      "median_cycle_other": 5.641360300972222
+    },
+    {
+      "week": "2026-04-27",
+      "merged": 10,
+      "merged_ai": 5,
+      "merged_other": 5,
+      "ai_share": 0.5,
+      "median_cycle_all": 13.486604991250001,
+      "median_cycle_ai": 13.954638891111111,
+      "median_cycle_other": 13.018571091388889
+    },
+    {
+      "week": "2026-05-04",
+      "merged": 14,
+      "merged_ai": 10,
+      "merged_other": 4,
+      "ai_share": 0.7142857142857143,
+      "median_cycle_all": 9.546083895555556,
+      "median_cycle_ai": 9.546083895555556,
+      "median_cycle_other": 14.111152942638888
+    },
+    {
+      "week": "2026-05-11",
+      "merged": 8,
+      "merged_ai": 5,
+      "merged_other": 3,
+      "ai_share": 0.625,
+      "median_cycle_all": 15.864987430277779,
+      "median_cycle_ai": 11.86536715138889,
+      "median_cycle_other": 29.16176068138889
+    },
+    {
+      "week": "2026-05-18",
+      "merged": 9,
+      "merged_ai": 6,
+      "merged_other": 3,
+      "ai_share": 0.6666666666666666,
+      "median_cycle_all": 12.937138526388889,
+      "median_cycle_ai": 8.710266185972223,
+      "median_cycle_other": 14.494219554444443
+    },
+    {
+      "week": "2026-05-25",
+      "merged": 10,
+      "merged_ai": 7,
+      "merged_other": 3,
+      "ai_share": 0.7,
+      "median_cycle_all": 7.564077776944444,
+      "median_cycle_ai": 7.256470666944444,
+      "median_cycle_other": 8.1994175
+    },
+    {
+      "week": "2026-06-01",
+      "merged": 14,
+      "merged_ai": 11,
+      "merged_other": 3,
+      "ai_share": 0.7857142857142857,
+      "median_cycle_all": 7.003448346388889,
+      "median_cycle_ai": 7.190810388055556,
+      "median_cycle_other": 6.816086304722222
+    },
+    {
+      "week": "2026-06-08",
+      "merged": 12,
+      "merged_ai": 8,
+      "merged_other": 4,
+      "ai_share": 0.6666666666666666,
+      "median_cycle_all": 8.786556331805556,
+      "median_cycle_ai": 8.786556331805556,
+      "median_cycle_other": 15.282574769166668
+    },
+    {
+      "week": "2026-06-15",
+      "merged": 11,
+      "merged_ai": 6,
+      "merged_other": 5,
+      "ai_share": 0.5454545454545454,
+      "median_cycle_all": 13.570150094722223,
+      "median_cycle_ai": 12.369063561250002,
+      "median_cycle_other": 13.570150094722223
+    },
+    {
+      "week": "2026-06-22",
+      "merged": 8,
+      "merged_ai": 4,
+      "merged_other": 4,
+      "ai_share": 0.5,
+      "median_cycle_all": 13.300278908333333,
+      "median_cycle_ai": 17.266088222361113,
+      "median_cycle_other": 9.26978041625
+    },
+    {
+      "week": "2026-06-29",
+      "merged": 12,
+      "merged_ai": 7,
+      "merged_other": 5,
+      "ai_share": 0.5833333333333334,
+      "median_cycle_all": 12.195352684722222,
+      "median_cycle_ai": 12.496654625555555,
+      "median_cycle_other": 11.894050743888888
+    }
+  ],
+  "comparison": [
+    {
+      "metric": "cycle_time_h",
+      "label": "Cycle time (open to merge)",
+      "n_ai": 124,
+      "n_other": 176,
+      "median_ai": 9.948496259583333,
+      "median_other": 12.890931470277778,
+      "delta_pct": -22.82562138724208,
+      "p_value": 0.16491754122938532,
+      "enough_data": true
+    },
+    {
+      "metric": "first_review_h",
+      "label": "Time to first review",
+      "n_ai": 124,
+      "n_other": 176,
+      "median_ai": 3.864340961111111,
+      "median_other": 3.772631473333333,
+      "delta_pct": 2.430915620198319,
+      "p_value": 0.5777111444277861,
+      "enough_data": true
+    },
+    {
+      "metric": "lead_time_h",
+      "label": "Lead time (first commit to merge)",
+      "n_ai": 124,
+      "n_other": 176,
+      "median_ai": 28.959748062916667,
+      "median_other": 31.170110041944447,
+      "delta_pct": -7.091287056906053,
+      "p_value": 0.40229885057471265,
+      "enough_data": true
+    },
+    {
+      "metric": "size",
+      "label": "PR size (lines changed)",
+      "n_ai": 124,
+      "n_other": 176,
+      "median_ai": 123.5,
+      "median_other": 95.5,
+      "delta_pct": 29.31937172774869,
+      "p_value": 0.01199400299850075,
+      "enough_data": true
+    },
+    {
+      "metric": "review_rounds",
+      "label": "Review rounds (changes requested)",
+      "n_ai": 124,
+      "n_other": 176,
+      "median_ai": 0.0,
+      "median_other": 0.0,
+      "delta_pct": null,
+      "p_value": 0.3773113443278361,
+      "enough_data": true
+    }
+  ],
+  "stratified": [
+    {
+      "bucket": "S",
+      "n_ai": 54,
+      "n_other": 92,
+      "median_ai": 6.907188677222223,
+      "median_other": 10.132563196388888,
+      "delta_pct": -31.8317730336599,
+      "enough_data": true
+    },
+    {
+      "bucket": "M",
+      "n_ai": 54,
+      "n_other": 75,
+      "median_ai": 13.702282907222223,
+      "median_other": 14.762744665833333,
+      "delta_pct": -7.183364493632586,
+      "enough_data": true
+    },
+    {
+      "bucket": "L",
+      "n_ai": 16,
+      "n_other": 9,
+      "median_ai": 22.105991855833334,
+      "median_other": 15.182903431388889,
+      "delta_pct": 45.597921739604594,
+      "enough_data": true
+    }
+  ],
+  "caveats": [
+    "AI-assisted status is self-reported (labels, trailers, PR text); unlabelled AI use is counted as non-AI.",
+    "Cohorts differ in more than AI use (task type, author experience, adoption timing). Treat differences as correlation, not causation.",
+    "Times are wall-clock hours, including nights and weekends.",
+    "These are team-level delivery signals. Do not use them to rank individuals."
+  ]
+}
