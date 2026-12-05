@@ -6,7 +6,7 @@
 
 Engineering delivery metrics from Git and pull-request data, with an **AI-assisted vs non-AI comparison that refuses to over-claim**. It outputs a single self-contained HTML dashboard (inline SVG, light and dark theme, no dependencies).
 
-![Dashboard](docs/dashboard.png)
+
 
 > The data in this screenshot and in `aimetrics sample` is **synthetic**. The generator deliberately bakes in effects (AI PRs a bit faster and larger) so there is something to display. They are **not findings about real teams**.
 
